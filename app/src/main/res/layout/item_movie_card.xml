@@ -1,0 +1,79 @@
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="4dp"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:gravity="center_horizontal">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="200dp">
+
+            <!-- Placeholder background -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_movie_placeholder"/>
+
+            <!-- Movie Poster -->
+            <ImageView
+                android:id="@+id/moviePoster"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerInside"
+                android:src="@drawable/mov"/>
+        </FrameLayout>
+
+        <!-- Movie Title -->
+        <TextView
+            android:id="@+id/movieTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Movie Title"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:paddingTop="8dp"
+            android:textAlignment="center"/>
+
+        <!-- Movie Note -->
+        <TextView
+            android:id="@+id/movieNote"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Short note about the movie."
+            android:textSize="14sp"
+            android:paddingTop="4dp"
+            android:textAlignment="center"/>
+
+        <!-- Mark as Watched Button -->
+        <Button
+            android:id="@+id/markWatchedBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mark as Watched ✅"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#E50914"
+            android:textColor="#FFFFFF"/>
+
+        <!-- Favorite Button -->
+        <Button
+            android:id="@+id/favoriteBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="♡ Add to Favorite"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#0082BF"
+            android:textColor="#FFFFFF"/>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

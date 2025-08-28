@@ -1,0 +1,161 @@
+<resources>
+    <!-- Hollywood Movies -->
+    <string-array name="hollywood_movies">
+        <item>Inception</item>
+        <item>The Dark Knight</item>
+        <item>Titanic</item>
+        <item>Avengers: Endgame</item>
+        <item>Interstellar</item>
+        <item>Jurassic Park</item>
+        <item>Forrest Gump</item>
+        <item>Gladiator</item>
+        <item>The Matrix</item>
+        <item>The Godfather</item>
+        <item>Pulp Fiction</item>
+        <item>The Lion King</item>
+        <item>Fight Club</item>
+        <item>The Shawshank Redemption</item>
+        <item>Avatar</item>
+        <item>The Avengers</item>
+        <item>Iron Man</item>
+        <item>Black Panther</item>
+        <item>Deadpool</item>
+        <item>Guardians of the Galaxy</item>
+        <item>Spider-Man: No Way Home</item>
+        <item>Doctor Strange</item>
+        <item>Wonder Woman</item>
+        <item>Captain Marvel</item>
+        <item>Ant-Man</item>
+        <item>Thor: Ragnarok</item>
+        <item>Star Wars: The Force Awakens</item>
+        <item>Star Wars: A New Hope</item>
+        <item>Avengers: Infinity War</item>
+        <item>The Batman</item>
+        <item>The Lord of the Rings: The Fellowship of the Ring</item>
+        <item>The Hobbit: An Unexpected Journey</item>
+        <item>Shutter Island</item>
+        <item>Frozen</item>
+        <item>Toy Story</item>
+        <item>Finding Nemo</item>
+        <item>Moana</item>
+        <item>Aladdin</item>
+        <item>Beauty and the Beast</item>
+        <item>Harry Potter and the Sorcerer\'s Stone</item>
+        <item>Harry Potter and the Deathly Hallows</item>
+        <item>The Hunger Games</item>
+        <item>Twilight</item>
+        <item>Maleficent</item>
+        <item>Transformers</item>
+        <item>Spider-Man: Homecoming</item>
+        <item>Venom</item>
+        <item>Joker</item>
+        <item>The Suicide Squad</item>
+    </string-array>
+
+    <!-- Bollywood Movies -->
+    <string-array name="bollywood_movies">
+        <item>3 Idiots</item>
+        <item>Dangal</item>
+        <item>PK</item>
+        <item>Lagaan</item>
+        <item>Sholay</item>
+        <item>Kabhi Khushi Kabhie Gham</item>
+        <item>Chennai Express</item>
+        <item>Bajrangi Bhaijaan</item>
+        <item>Tanu Weds Manu</item>
+        <item>Queen</item>
+        <item>Andhadhun</item>
+        <item>Barfi!</item>
+        <item>Padmaavat</item>
+        <item>Gully Boy</item>
+        <item>Raazi</item>
+        <item>Zindagi Na Milegi Dobara</item>
+        <item>Kahaani</item>
+        <item>Bhaag Milkha Bhaag</item>
+        <item>Goliyon Ki Raasleela Ram-Leela</item>
+        <item>Sultan</item>
+        <item>War</item>
+        <item>Kick</item>
+        <item>Bahubali</item>
+        <item>Om Shanti Om</item>
+        <item>Jodhaa Akbar</item>
+        <item>Ra.One</item>
+        <item>Housefull</item>
+        <item>Don</item>
+        <item>Don 2</item>
+        <item>Student of the Year</item>
+        <item>Ek Tha Tiger</item>
+        <item>Dhoom 3</item>
+        <item>Bang Bang</item>
+        <item>PK</item>
+        <item>Robot</item>
+        <item>Kick 2</item>
+        <item>Ready</item>
+        <item>Raabta</item>
+        <item>Warrior</item>
+        <item>Rock On!!</item>
+        <item>Munna Bhai M.B.B.S.</item>
+        <item>Lootera</item>
+        <item>Drishyam</item>
+        <item>Tumbbad</item>
+        <item>Ek Villain</item>
+        <item>Raees</item>
+        <item>Bajrangi Bhaijaan 2</item>
+        <item>Pathaan</item>
+        <item>KGF Chapter 1</item>
+        <item>KGF Chapter 2</item>
+    </string-array>
+
+    <!-- Bangla Movies -->
+    <string-array name="bangla_movies">
+        <item>Poramon</item>
+        <item>Moner Manush</item>
+        <item>Television</item>
+        <item>Pushpita</item>
+        <item>Chuye Dile Mon</item>
+        <item>Jannat</item>
+        <item>Shikari</item>
+        <item>Dhaka Attack</item>
+        <item>Aguner Poroshmoni</item>
+        <item>Meherjaan</item>
+        <item>Third Person Singular Number</item>
+        <item>Ghetuputra Komola</item>
+        <item>Ontorjatra</item>
+        <item>Television</item>
+        <item>Doob</item>
+        <item>Amar Bondhu Rashed</item>
+        <item>Krishno</item>
+        <item>Hawa</item>
+        <item>Brihonnola</item>
+        <item>Shonkhonil Karagar</item>
+        <item>Rokto</item>
+        <item>Runway</item>
+        <item>Swapnajaal</item>
+        <item>Rajkahini</item>
+        <item>Debi</item>
+        <item>Fagun Haway</item>
+        <item>Mayaboti</item>
+        <item>Bazaar</item>
+        <item>Gohine Shobdo</item>
+        <item>Chander Pahar</item>
+        <item>Doob: No Bed of Roses</item>
+        <item>Nishpap</item>
+        <item>Bikkhov</item>
+        <item>Shobdo</item>
+        <item>Kagojer Phool</item>
+        <item>Shuvoda</item>
+        <item>Bhalobasha Zindabad</item>
+        <item>Jibondhuli</item>
+        <item>Mrittika Maya</item>
+        <item>Sareng Bou</item>
+        <item>Swapner Din</item>
+        <item>Apon Manush</item>
+        <item>Rupkothar Golpo</item>
+        <item>Aguner Poroshmoni</item>
+        <item>Monpura</item>
+        <item>Bhalobashar Rong</item>
+        <item>Shonar Pahar</item>
+        <item>Jiboner Golpo</item>
+        <item>Projapoti</item>
+    </string-array>
+</resources>
